@@ -1,0 +1,31 @@
+MD Reader (黑金版) — 版权与授权声明
+Copyright (c) 2026 YG. All rights reserved.
+
+版权所有 © 2026 YG（GitHub: yzzdiao）。保留所有权利。
+
+一、允许的使用
+1. 任何人可以免费下载、安装并运行本软件，用于个人学习、研究、自用等非商业目的。
+2. 可以在非商业目的下复制、修改本软件源码；复制或修改时请保留本版权声明及本授权声明。
+3. 可以为本软件提交 Issue 或 Pull Request，视为同意以相同授权纳入本项目。
+
+二、商业使用
+1. 未经版权所有者 YG 事先书面许可，不得将本软件（含源码、APK 安装包、修改版本及衍生作品）
+   用于任何商业目的，包括但不限于：销售、付费分发、应用商店上架收费、内购、订阅、广告变现、
+   随商业产品捆绑分发、将其作为商业服务的一部分对外提供等。
+2. 如需商业授权（包括闭源二次开发、改名发布、企业内部分发等），请通过 GitHub 账号
+   https://github.com/yzzdiao 联系版权所有者取得书面授权。
+
+三、免责声明
+本软件按“现状”提供，不附带任何明示或暗示的担保，包括但不限于对适销性、特定用途适用性
+及不侵权的担保。在任何情况下，作者或版权所有者均不对任何索赔、损害或其他责任负责，
+无论是在合同诉讼、侵权诉讼还是其他诉讼中，因本软件或本软件的使用或其他交易而产生、
+引起或与之相关。
+
+四、其他
+1. 本软件不使用任何第三方开源库；Android 系统 API 的版权归 Google 所有，其使用受相应许可约束。
+2. 本文档的最终解释权归版权所有者 YG 所有。
+
+---
+English summary: Source-available, all rights reserved. Free for personal, non-commercial use.
+Commercial use (sales, paid distribution, ad monetization, bundling in commercial products, etc.)
+requires prior written permission from the copyright holder YG (GitHub: yzzdiao).

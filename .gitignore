@@ -1,0 +1,25 @@
+# 构建产物
+classes/
+dexout/
+gen/
+compiled.flata
+res.apk
+classes.list
+*.unsigned.apk
+*.signed.apk
+mdreader.apk
+dist/MDReader.apk
+
+# 预构建发布包保留
+!dist/MDReader-*.apk
+
+# 签名文件（切勿提交）
+*.keystore
+*.jks
+*.p12
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
